@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Command-Line Unit Converter
 
@@ -44,3 +45,6 @@ Temperature in °C: 37
 
 ## Author
 Deepthireddy Bokka
+=======
+# command-line-unit-converter
+>>>>>>> 3e0fde3d67252b00d6c010e124ce6611aba38ff1
